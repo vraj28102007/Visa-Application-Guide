@@ -1,26 +1,33 @@
-# Visa Application Assistant 🌍
+Visa Application Assistant 🌍
 
-## 📌 Project Description
-Visa Application Assistant is a web-based chatbot that helps users understand visa requirements, application process, and required documents.
+A web-based chatbot that helps users understand visa requirements, the application process and the documents they need.
 
-## 🚀 Features
-- Chat-based visa guidance
-- Country and visa type selection
-- Step-by-step visa process explanation
-- Simple and user-friendly interface
+🔗 Live demo: https://vraj28102007.github.io/Visa-Application-Guide/ (works after you turn on GitHub Pages)
 
-## 🛠️ Technologies Used
-- HTML
-- CSS
-- JavaScript
+🚀 Features
+Chat-based visa guidance
+Country and visa type selection
+Step-by-step explanation of the visa process
+Simple, user-friendly interface
+🛠️ Built With
+HTML
+CSS
+JavaScript
+📷 Screenshots
 
-## 📷 Screenshots
-(Add your screenshots here)
+Home screen Chat screen
 
-## 📂 Project Structure
-- index.html → Main website file
-- documentation.md → Detailed documentation
-- demo.mp4 → Project demo video
+▶️ How to Run
+Download or clone this repository: git clone https://github.com/vraj28102007/Visa-Application-Guide.git
+Open index.html in your browser (or use the VS Code Live Server extension).
+📂 Project Structure
+index.html → main page of the chatbot
+creative/ → creative / design files
+documentation/ → project documentation
+🔮 Future Improvements
+Add more countries and visa types
+Make the layout fully mobile responsive
+Connect to a backend or API for live visa information
+👨‍💻 Author
 
-## 👨‍💻 Author
-Makwana Vraj
+Vraj Makwana
